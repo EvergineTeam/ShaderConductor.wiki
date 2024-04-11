@@ -33,7 +33,7 @@ Linux additional Steps (Patchelf command) [article](https://www.mankier.com/1/pa
 ```
 patchelf --set-soname libdxcompiler.so libdxcompiler.so
 mv libdxcompiler.so libdxcompiler.so.3.7
-patchelf --set-rpath '$ORIGIN' libdxcompiler.so
+patchelf --set-rpath '$ORIGIN' libdxcompiler.so.3.7
 
 patchelf --set-rpath '$ORIGIN' libShaderConductor.so
 
